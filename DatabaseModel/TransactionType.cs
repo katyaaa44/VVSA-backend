@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-namespace VVSA_backend.DatabaseModel;
+﻿namespace VVSA_backend.DatabaseModel;
 
 public partial class TransactionType
 {
